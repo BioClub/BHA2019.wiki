@@ -12,4 +12,12 @@ An incubator is an equipment used in a lab to culture organisms by making a comf
 
 # What is PCR?
 
-PCR stands for Polymerase Chain Reaction,  the process of duplicating DNA so we can detect them, in layman's terms.
+PCR stands for Polymerase Chain Reaction, the process of duplicating DNA so we can detect them, in layman's terms.
+
+# What is CRISPR?
+
+CRISPR stands for Clustered Regularly Interspaced Short Palindromic Repeats, it's used for genome editing. [More info](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr)
+
+# I don't understand anything written here.
+
+Please come to our [info session](https://www.facebook.com/events/352981788618595/) held on Jan 15, or come to any of our weekly meetings and we'll be happy to answer further questions!

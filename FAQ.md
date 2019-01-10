@@ -12,4 +12,4 @@ An incubator is an equipment used in a lab to culture organisms by making a comf
 
 # What is PCR?
 
-PCR stands for Polymerase Chain Reaction,  the process of duplicating DNA so we can detect them in layman's terms.
+PCR stands for Polymerase Chain Reaction,  the process of duplicating DNA so we can detect them, in layman's terms.
